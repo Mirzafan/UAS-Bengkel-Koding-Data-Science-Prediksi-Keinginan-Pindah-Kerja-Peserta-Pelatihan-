@@ -1,0 +1,1191 @@
+{
+  "best_model_name": "Voting Classifier (LR+KNN+DT)",
+  "best_model_category": "Ensemble Voting",
+  "best_params": {
+    "clf__weights": [
+      1,
+      1,
+      1
+    ],
+    "clf__lr__l1_ratio": 0.8,
+    "clf__lr__C": 1.0,
+    "clf__knn__weights": "distance",
+    "clf__knn__n_neighbors": 9,
+    "clf__dt__min_samples_leaf": 15,
+    "clf__dt__max_depth": 5
+  },
+  "split_strategy": "80:10:10 Stratified Before Preprocessing",
+  "dataset_stats": {
+    "raw_rows": 25000,
+    "raw_cols": 27,
+    "train_raw_rows": 20000,
+    "train_clean_rows": 16134,
+    "duplicate_rows_removed_in_train": 3866,
+    "val_rows": 2500,
+    "test_rows": 2500,
+    "selected_features_count": 15,
+    "target_0_pct": 75.19,
+    "target_1_pct": 24.81,
+    "corr_gaji_pengalaman": 0.9759,
+    "corr_jam_modul": 0.9623
+  },
+  "features": [
+    "indeks_pembangunan_kota",
+    "skor_kepuasan_kerja",
+    "persentase_kenaikan_gaji",
+    "lama_pengalaman_thn",
+    "estimasi_gaji_bulanan_juta",
+    "status_kuliah",
+    "pengalaman_relevan",
+    "pendidikan",
+    "jeda_pindah_kerja_thn",
+    "ukuran_perusahaan",
+    "jenis_kelamin",
+    "tipe_perusahaan",
+    "jumlah_modul_selesai",
+    "jurusan",
+    "jam_pelatihan"
+  ],
+  "num_cols": [
+    "indeks_pembangunan_kota",
+    "skor_kepuasan_kerja",
+    "persentase_kenaikan_gaji",
+    "estimasi_gaji_bulanan_juta",
+    "jumlah_modul_selesai",
+    "jam_pelatihan"
+  ],
+  "ord_cols": [
+    "lama_pengalaman_thn",
+    "jeda_pindah_kerja_thn",
+    "ukuran_perusahaan"
+  ],
+  "nom_cols": [
+    "status_kuliah",
+    "pengalaman_relevan",
+    "pendidikan",
+    "jenis_kelamin",
+    "tipe_perusahaan",
+    "jurusan"
+  ],
+  "ord_categories": [
+    [
+      "<1",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      ">20"
+    ],
+    [
+      "belum pernah",
+      "1",
+      "2",
+      "3",
+      "4",
+      ">4"
+    ],
+    [
+      "<10",
+      "10-49",
+      "50-99",
+      "100-500",
+      "500-999",
+      "1000-4999",
+      "5000-9999",
+      "10000+"
+    ]
+  ],
+  "nom_categories": {
+    "status_kuliah": [
+      "kuliah paruh waktu",
+      "kuliah penuh waktu",
+      "tidak kuliah"
+    ],
+    "pengalaman_relevan": [
+      "ada",
+      "tidak ada"
+    ],
+    "pendidikan": [
+      "s1",
+      "s2",
+      "s3",
+      "sd",
+      "sma"
+    ],
+    "jenis_kelamin": [
+      "lainnya",
+      "laki-laki",
+      "perempuan"
+    ],
+    "tipe_perusahaan": [
+      "lainnya",
+      "lsm",
+      "sektor publik",
+      "startup berpendanaan",
+      "startup tahap awal",
+      "swasta (pt)"
+    ],
+    "jurusan": [
+      "bisnis",
+      "humaniora",
+      "lainnya",
+      "seni",
+      "stem",
+      "tanpa jurusan"
+    ]
+  },
+  "anova_top20": [
+    {
+      "Fitur_Encoded": "indeks_pembangunan_kota",
+      "F_Statistic": 2043.5703,
+      "p_value": 0.0,
+      "Signifikan (p<0.05)": true
+    },
+    {
+      "Fitur_Encoded": "skor_kepuasan_kerja",
+      "F_Statistic": 1837.6854,
+      "p_value": 0.0,
+      "Signifikan (p<0.05)": true
+    },
+    {
+      "Fitur_Encoded": "persentase_kenaikan_gaji",
+      "F_Statistic": 847.0964,
+      "p_value": 0.0,
+      "Signifikan (p<0.05)": true
+    },
+    {
+      "Fitur_Encoded": "lama_pengalaman_thn",
+      "F_Statistic": 498.1686,
+      "p_value": 0.0,
+      "Signifikan (p<0.05)": true
+    },
+    {
+      "Fitur_Encoded": "estimasi_gaji_bulanan_juta",
+      "F_Statistic": 487.6138,
+      "p_value": 0.0,
+      "Signifikan (p<0.05)": true
+    },
+    {
+      "Fitur_Encoded": "status_kuliah_kuliah penuh waktu",
+      "F_Statistic": 367.7367,
+      "p_value": 0.0,
+      "Signifikan (p<0.05)": true
+    },
+    {
+      "Fitur_Encoded": "status_kuliah_tidak kuliah",
+      "F_Statistic": 304.3263,
+      "p_value": 0.0,
+      "Signifikan (p<0.05)": true
+    },
+    {
+      "Fitur_Encoded": "pengalaman_relevan_ada",
+      "F_Statistic": 265.5272,
+      "p_value": 0.0,
+      "Signifikan (p<0.05)": true
+    },
+    {
+      "Fitur_Encoded": "pengalaman_relevan_tidak ada",
+      "F_Statistic": 265.5272,
+      "p_value": 0.0,
+      "Signifikan (p<0.05)": true
+    },
+    {
+      "Fitur_Encoded": "pendidikan_s1",
+      "F_Statistic": 117.601,
+      "p_value": 0.0,
+      "Signifikan (p<0.05)": true
+    },
+    {
+      "Fitur_Encoded": "jeda_pindah_kerja_thn",
+      "F_Statistic": 112.2267,
+      "p_value": 0.0,
+      "Signifikan (p<0.05)": true
+    },
+    {
+      "Fitur_Encoded": "ukuran_perusahaan",
+      "F_Statistic": 106.6854,
+      "p_value": 0.0,
+      "Signifikan (p<0.05)": true
+    },
+    {
+      "Fitur_Encoded": "tipe_perusahaan_startup berpendanaan",
+      "F_Statistic": 57.9609,
+      "p_value": 0.0,
+      "Signifikan (p<0.05)": true
+    },
+    {
+      "Fitur_Encoded": "tipe_perusahaan_swasta (pt)",
+      "F_Statistic": 48.7706,
+      "p_value": 0.0,
+      "Signifikan (p<0.05)": true
+    },
+    {
+      "Fitur_Encoded": "pendidikan_s2",
+      "F_Statistic": 34.0965,
+      "p_value": 0.0,
+      "Signifikan (p<0.05)": true
+    },
+    {
+      "Fitur_Encoded": "pendidikan_sma",
+      "F_Statistic": 25.371,
+      "p_value": 0.0,
+      "Signifikan (p<0.05)": true
+    },
+    {
+      "Fitur_Encoded": "pendidikan_s3",
+      "F_Statistic": 22.1061,
+      "p_value": 0.0,
+      "Signifikan (p<0.05)": true
+    },
+    {
+      "Fitur_Encoded": "pendidikan_sd",
+      "F_Statistic": 20.5787,
+      "p_value": 0.0,
+      "Signifikan (p<0.05)": true
+    },
+    {
+      "Fitur_Encoded": "tipe_perusahaan_lsm",
+      "F_Statistic": 10.6033,
+      "p_value": 0.0011,
+      "Signifikan (p<0.05)": true
+    },
+    {
+      "Fitur_Encoded": "jumlah_modul_selesai",
+      "F_Statistic": 8.7119,
+      "p_value": 0.0032,
+      "Signifikan (p<0.05)": true
+    }
+  ],
+  "results_table": [
+    {
+      "Skenario": "1. Direct Modeling",
+      "Kategori Model": "Konvensional",
+      "Model": "Logistic Regression",
+      "Val_Accuracy": 0.7964,
+      "Val_F1": 0.4905,
+      "Test_Accuracy": 0.7892,
+      "Test_Precision": 0.6247,
+      "Test_Recall": 0.3962,
+      "Test_F1": 0.4848
+    },
+    {
+      "Skenario": "1. Direct Modeling",
+      "Kategori Model": "Ensemble Bagging",
+      "Model": "Random Forest",
+      "Val_Accuracy": 0.9412,
+      "Val_F1": 0.8794,
+      "Test_Accuracy": 0.9416,
+      "Test_Precision": 0.8987,
+      "Test_Recall": 0.8642,
+      "Test_F1": 0.8811
+    },
+    {
+      "Skenario": "1. Direct Modeling",
+      "Kategori Model": "Ensemble Voting",
+      "Model": "Voting Classifier (LR+KNN+DT)",
+      "Val_Accuracy": 0.848,
+      "Val_F1": 0.623,
+      "Test_Accuracy": 0.8636,
+      "Test_Precision": 0.8434,
+      "Test_Recall": 0.5591,
+      "Test_F1": 0.6724
+    },
+    {
+      "Skenario": "2. Preprocessing",
+      "Kategori Model": "Konvensional",
+      "Model": "Logistic Regression (ElasticNet)",
+      "Val_Accuracy": 0.742,
+      "Val_F1": 0.5814,
+      "Test_Accuracy": 0.744,
+      "Test_Precision": 0.4926,
+      "Test_Recall": 0.7444,
+      "Test_F1": 0.5929
+    },
+    {
+      "Skenario": "2. Preprocessing",
+      "Kategori Model": "Ensemble Bagging",
+      "Model": "Random Forest",
+      "Val_Accuracy": 0.81,
+      "Val_F1": 0.658,
+      "Test_Accuracy": 0.8128,
+      "Test_Precision": 0.6042,
+      "Test_Recall": 0.7316,
+      "Test_F1": 0.6618
+    },
+    {
+      "Skenario": "2. Preprocessing",
+      "Kategori Model": "Ensemble Voting",
+      "Model": "Voting Classifier (LR+KNN+DT)",
+      "Val_Accuracy": 0.7944,
+      "Val_F1": 0.6164,
+      "Test_Accuracy": 0.8084,
+      "Test_Precision": 0.6034,
+      "Test_Recall": 0.6853,
+      "Test_F1": 0.6417
+    },
+    {
+      "Skenario": "3. Hyperparameter Tuning",
+      "Kategori Model": "Konvensional",
+      "Model": "Logistic Regression (Regularized)",
+      "Val_Accuracy": 0.7548,
+      "Val_F1": 0.5769,
+      "Test_Accuracy": 0.7648,
+      "Test_Precision": 0.5231,
+      "Test_Recall": 0.6869,
+      "Test_F1": 0.5939
+    },
+    {
+      "Skenario": "3. Hyperparameter Tuning",
+      "Kategori Model": "Ensemble Bagging",
+      "Model": "Random Forest",
+      "Val_Accuracy": 0.8148,
+      "Val_F1": 0.6552,
+      "Test_Accuracy": 0.8212,
+      "Test_Precision": 0.6234,
+      "Test_Recall": 0.722,
+      "Test_F1": 0.6691
+    },
+    {
+      "Skenario": "3. Hyperparameter Tuning",
+      "Kategori Model": "Ensemble Voting",
+      "Model": "Voting Classifier (LR+KNN+DT)",
+      "Val_Accuracy": 0.8344,
+      "Val_F1": 0.6835,
+      "Test_Accuracy": 0.8492,
+      "Test_Precision": 0.6812,
+      "Test_Recall": 0.7476,
+      "Test_F1": 0.7129
+    }
+  ],
+  "top_feature_importances": [
+    {
+      "Rank": 1,
+      "Fitur": "skor_kepuasan_kerja",
+      "Importance": 0.1867
+    },
+    {
+      "Rank": 2,
+      "Fitur": "indeks_pembangunan_kota",
+      "Importance": 0.1393
+    },
+    {
+      "Rank": 3,
+      "Fitur": "persentase_kenaikan_gaji",
+      "Importance": 0.1102
+    },
+    {
+      "Rank": 4,
+      "Fitur": "ukuran_perusahaan",
+      "Importance": 0.0695
+    },
+    {
+      "Rank": 5,
+      "Fitur": "estimasi_gaji_bulanan_juta",
+      "Importance": 0.059
+    },
+    {
+      "Rank": 6,
+      "Fitur": "lama_pengalaman_thn",
+      "Importance": 0.0582
+    },
+    {
+      "Rank": 7,
+      "Fitur": "jumlah_modul_selesai",
+      "Importance": 0.0574
+    },
+    {
+      "Rank": 8,
+      "Fitur": "jam_pelatihan",
+      "Importance": 0.0545
+    },
+    {
+      "Rank": 9,
+      "Fitur": "jeda_pindah_kerja_thn",
+      "Importance": 0.0494
+    },
+    {
+      "Rank": 10,
+      "Fitur": "pendidikan",
+      "Importance": 0.0378
+    },
+    {
+      "Rank": 11,
+      "Fitur": "status_kuliah",
+      "Importance": 0.0342
+    },
+    {
+      "Rank": 12,
+      "Fitur": "pengalaman_relevan",
+      "Importance": 0.0289
+    },
+    {
+      "Rank": 13,
+      "Fitur": "tipe_perusahaan",
+      "Importance": 0.0283
+    },
+    {
+      "Rank": 14,
+      "Fitur": "jurusan",
+      "Importance": 0.0131
+    },
+    {
+      "Rank": 15,
+      "Fitur": "jenis_kelamin",
+      "Importance": 0.0096
+    }
+  ],
+  "feature_importances_by_scenario": {
+    "1. Direct Modeling": {
+      "Konvensional": {
+        "model_name": "Logistic Regression",
+        "top_features": [
+          {
+            "Rank": 1,
+            "Fitur": "skor_kepuasan_kerja",
+            "Importance": 0.1902
+          },
+          {
+            "Rank": 2,
+            "Fitur": "persentase_kenaikan_gaji",
+            "Importance": 0.0841
+          },
+          {
+            "Rank": 3,
+            "Fitur": "estimasi_gaji_bulanan_juta",
+            "Importance": 0.0675
+          },
+          {
+            "Rank": 4,
+            "Fitur": "sudah_ajukan_resign",
+            "Importance": 0.0597
+          },
+          {
+            "Rank": 5,
+            "Fitur": "akses_lamaran_linkedin",
+            "Importance": 0.0145
+          },
+          {
+            "Rank": 6,
+            "Fitur": "jumlah_modul_selesai",
+            "Importance": 0.0058
+          },
+          {
+            "Rank": 7,
+            "Fitur": "pendidikan",
+            "Importance": 0.0053
+          },
+          {
+            "Rank": 8,
+            "Fitur": "tipe_perusahaan",
+            "Importance": 0.0042
+          },
+          {
+            "Rank": 9,
+            "Fitur": "ukuran_perusahaan",
+            "Importance": 0.0042
+          },
+          {
+            "Rank": 10,
+            "Fitur": "kode_departemen_asal",
+            "Importance": 0.0035
+          },
+          {
+            "Rank": 11,
+            "Fitur": "jeda_pindah_kerja_thn",
+            "Importance": 0.0034
+          },
+          {
+            "Rank": 12,
+            "Fitur": "tanggal_daftar",
+            "Importance": 0.0031
+          },
+          {
+            "Rank": 13,
+            "Fitur": "jarak_rumah_ke_kantor_km",
+            "Importance": 0.0026
+          },
+          {
+            "Rank": 14,
+            "Fitur": "jurusan",
+            "Importance": 0.0024
+          },
+          {
+            "Rank": 15,
+            "Fitur": "jam_pelatihan",
+            "Importance": 0.002
+          }
+        ]
+      },
+      "Ensemble Bagging": {
+        "model_name": "Random Forest",
+        "top_features": [
+          {
+            "Rank": 1,
+            "Fitur": "sudah_ajukan_resign",
+            "Importance": 0.3986
+          },
+          {
+            "Rank": 2,
+            "Fitur": "akses_lamaran_linkedin",
+            "Importance": 0.1006
+          },
+          {
+            "Rank": 3,
+            "Fitur": "skor_kepuasan_kerja",
+            "Importance": 0.0731
+          },
+          {
+            "Rank": 4,
+            "Fitur": "indeks_pembangunan_kota",
+            "Importance": 0.0421
+          },
+          {
+            "Rank": 5,
+            "Fitur": "persentase_kenaikan_gaji",
+            "Importance": 0.0336
+          },
+          {
+            "Rank": 6,
+            "Fitur": "kode_kota",
+            "Importance": 0.0124
+          },
+          {
+            "Rank": 7,
+            "Fitur": "ukuran_perusahaan",
+            "Importance": 0.012
+          },
+          {
+            "Rank": 8,
+            "Fitur": "status_kuliah",
+            "Importance": 0.0111
+          },
+          {
+            "Rank": 9,
+            "Fitur": "pengalaman_relevan",
+            "Importance": 0.0095
+          },
+          {
+            "Rank": 10,
+            "Fitur": "estimasi_gaji_bulanan_juta",
+            "Importance": 0.0088
+          },
+          {
+            "Rank": 11,
+            "Fitur": "kode_departemen_asal",
+            "Importance": 0.0081
+          },
+          {
+            "Rank": 12,
+            "Fitur": "jarak_rumah_ke_kantor_km",
+            "Importance": 0.0064
+          },
+          {
+            "Rank": 13,
+            "Fitur": "pendidikan",
+            "Importance": 0.0045
+          },
+          {
+            "Rank": 14,
+            "Fitur": "jumlah_modul_selesai",
+            "Importance": 0.0044
+          },
+          {
+            "Rank": 15,
+            "Fitur": "tanggal_daftar",
+            "Importance": 0.0039
+          }
+        ]
+      },
+      "Ensemble Voting": {
+        "model_name": "Voting Classifier (LR+KNN+DT)",
+        "top_features": [
+          {
+            "Rank": 1,
+            "Fitur": "sudah_ajukan_resign",
+            "Importance": 0.2259
+          },
+          {
+            "Rank": 2,
+            "Fitur": "skor_kepuasan_kerja",
+            "Importance": 0.1393
+          },
+          {
+            "Rank": 3,
+            "Fitur": "akses_lamaran_linkedin",
+            "Importance": 0.0599
+          },
+          {
+            "Rank": 4,
+            "Fitur": "estimasi_gaji_bulanan_juta",
+            "Importance": 0.0452
+          },
+          {
+            "Rank": 5,
+            "Fitur": "persentase_kenaikan_gaji",
+            "Importance": 0.0446
+          },
+          {
+            "Rank": 6,
+            "Fitur": "indeks_pembangunan_kota",
+            "Importance": 0.032
+          },
+          {
+            "Rank": 7,
+            "Fitur": "pengalaman_relevan",
+            "Importance": 0.0144
+          },
+          {
+            "Rank": 8,
+            "Fitur": "kode_kota",
+            "Importance": 0.0137
+          },
+          {
+            "Rank": 9,
+            "Fitur": "ukuran_perusahaan",
+            "Importance": 0.0135
+          },
+          {
+            "Rank": 10,
+            "Fitur": "jam_pelatihan",
+            "Importance": 0.0099
+          },
+          {
+            "Rank": 11,
+            "Fitur": "sumber_info",
+            "Importance": 0.0063
+          },
+          {
+            "Rank": 12,
+            "Fitur": "jurusan",
+            "Importance": 0.0059
+          },
+          {
+            "Rank": 13,
+            "Fitur": "jumlah_modul_selesai",
+            "Importance": 0.0053
+          },
+          {
+            "Rank": 14,
+            "Fitur": "status_kuliah",
+            "Importance": 0.0052
+          },
+          {
+            "Rank": 15,
+            "Fitur": "lama_pengalaman_thn",
+            "Importance": 0.0047
+          }
+        ]
+      }
+    },
+    "2. Preprocessing": {
+      "Konvensional": {
+        "model_name": "Logistic Regression (ElasticNet)",
+        "top_features": [
+          {
+            "Rank": 1,
+            "Fitur": "skor_kepuasan_kerja",
+            "Importance": 0.0955
+          },
+          {
+            "Rank": 2,
+            "Fitur": "indeks_pembangunan_kota",
+            "Importance": 0.0685
+          },
+          {
+            "Rank": 3,
+            "Fitur": "persentase_kenaikan_gaji",
+            "Importance": 0.0338
+          },
+          {
+            "Rank": 4,
+            "Fitur": "pendidikan",
+            "Importance": 0.0119
+          },
+          {
+            "Rank": 5,
+            "Fitur": "pengalaman_relevan",
+            "Importance": 0.0064
+          },
+          {
+            "Rank": 6,
+            "Fitur": "lama_pengalaman_thn",
+            "Importance": 0.0023
+          },
+          {
+            "Rank": 7,
+            "Fitur": "jeda_pindah_kerja_thn",
+            "Importance": 0.002
+          },
+          {
+            "Rank": 8,
+            "Fitur": "tipe_perusahaan",
+            "Importance": 0.0012
+          },
+          {
+            "Rank": 9,
+            "Fitur": "status_kuliah",
+            "Importance": 0.0011
+          },
+          {
+            "Rank": 10,
+            "Fitur": "jenis_kelamin",
+            "Importance": 0.0003
+          },
+          {
+            "Rank": 11,
+            "Fitur": "estimasi_gaji_bulanan_juta",
+            "Importance": 0.0002
+          },
+          {
+            "Rank": 12,
+            "Fitur": "ukuran_perusahaan",
+            "Importance": 0.0
+          },
+          {
+            "Rank": 13,
+            "Fitur": "jumlah_modul_selesai",
+            "Importance": 0.0
+          },
+          {
+            "Rank": 14,
+            "Fitur": "jurusan",
+            "Importance": 0.0
+          },
+          {
+            "Rank": 15,
+            "Fitur": "jam_pelatihan",
+            "Importance": 0.0
+          }
+        ]
+      },
+      "Ensemble Bagging": {
+        "model_name": "Random Forest",
+        "top_features": [
+          {
+            "Rank": 1,
+            "Fitur": "skor_kepuasan_kerja",
+            "Importance": 0.1281
+          },
+          {
+            "Rank": 2,
+            "Fitur": "indeks_pembangunan_kota",
+            "Importance": 0.1112
+          },
+          {
+            "Rank": 3,
+            "Fitur": "persentase_kenaikan_gaji",
+            "Importance": 0.0622
+          },
+          {
+            "Rank": 4,
+            "Fitur": "ukuran_perusahaan",
+            "Importance": 0.0417
+          },
+          {
+            "Rank": 5,
+            "Fitur": "pengalaman_relevan",
+            "Importance": 0.0188
+          },
+          {
+            "Rank": 6,
+            "Fitur": "lama_pengalaman_thn",
+            "Importance": 0.0173
+          },
+          {
+            "Rank": 7,
+            "Fitur": "estimasi_gaji_bulanan_juta",
+            "Importance": 0.017
+          },
+          {
+            "Rank": 8,
+            "Fitur": "pendidikan",
+            "Importance": 0.0145
+          },
+          {
+            "Rank": 9,
+            "Fitur": "status_kuliah",
+            "Importance": 0.0118
+          },
+          {
+            "Rank": 10,
+            "Fitur": "tipe_perusahaan",
+            "Importance": 0.0108
+          },
+          {
+            "Rank": 11,
+            "Fitur": "jam_pelatihan",
+            "Importance": 0.0061
+          },
+          {
+            "Rank": 12,
+            "Fitur": "jeda_pindah_kerja_thn",
+            "Importance": 0.0034
+          },
+          {
+            "Rank": 13,
+            "Fitur": "jumlah_modul_selesai",
+            "Importance": 0.0028
+          },
+          {
+            "Rank": 14,
+            "Fitur": "jenis_kelamin",
+            "Importance": 0.0017
+          },
+          {
+            "Rank": 15,
+            "Fitur": "jurusan",
+            "Importance": 0.0
+          }
+        ]
+      },
+      "Ensemble Voting": {
+        "model_name": "Voting Classifier (LR+KNN+DT)",
+        "top_features": [
+          {
+            "Rank": 1,
+            "Fitur": "skor_kepuasan_kerja",
+            "Importance": 0.121
+          },
+          {
+            "Rank": 2,
+            "Fitur": "indeks_pembangunan_kota",
+            "Importance": 0.0984
+          },
+          {
+            "Rank": 3,
+            "Fitur": "persentase_kenaikan_gaji",
+            "Importance": 0.0554
+          },
+          {
+            "Rank": 4,
+            "Fitur": "ukuran_perusahaan",
+            "Importance": 0.0283
+          },
+          {
+            "Rank": 5,
+            "Fitur": "tipe_perusahaan",
+            "Importance": 0.0084
+          },
+          {
+            "Rank": 6,
+            "Fitur": "pengalaman_relevan",
+            "Importance": 0.0051
+          },
+          {
+            "Rank": 7,
+            "Fitur": "pendidikan",
+            "Importance": 0.0046
+          },
+          {
+            "Rank": 8,
+            "Fitur": "jeda_pindah_kerja_thn",
+            "Importance": 0.0035
+          },
+          {
+            "Rank": 9,
+            "Fitur": "jumlah_modul_selesai",
+            "Importance": 0.0019
+          },
+          {
+            "Rank": 10,
+            "Fitur": "estimasi_gaji_bulanan_juta",
+            "Importance": 0.0006
+          },
+          {
+            "Rank": 11,
+            "Fitur": "lama_pengalaman_thn",
+            "Importance": 0.0
+          },
+          {
+            "Rank": 12,
+            "Fitur": "status_kuliah",
+            "Importance": 0.0
+          },
+          {
+            "Rank": 13,
+            "Fitur": "jenis_kelamin",
+            "Importance": 0.0
+          },
+          {
+            "Rank": 14,
+            "Fitur": "jurusan",
+            "Importance": 0.0
+          },
+          {
+            "Rank": 15,
+            "Fitur": "jam_pelatihan",
+            "Importance": 0.0
+          }
+        ]
+      }
+    },
+    "3. Hyperparameter Tuning": {
+      "Konvensional": {
+        "model_name": "Logistic Regression (Regularized)",
+        "top_features": [
+          {
+            "Rank": 1,
+            "Fitur": "skor_kepuasan_kerja",
+            "Importance": 0.1013
+          },
+          {
+            "Rank": 2,
+            "Fitur": "indeks_pembangunan_kota",
+            "Importance": 0.0673
+          },
+          {
+            "Rank": 3,
+            "Fitur": "persentase_kenaikan_gaji",
+            "Importance": 0.0308
+          },
+          {
+            "Rank": 4,
+            "Fitur": "pendidikan",
+            "Importance": 0.0055
+          },
+          {
+            "Rank": 5,
+            "Fitur": "lama_pengalaman_thn",
+            "Importance": 0.0028
+          },
+          {
+            "Rank": 6,
+            "Fitur": "estimasi_gaji_bulanan_juta",
+            "Importance": 0.0026
+          },
+          {
+            "Rank": 7,
+            "Fitur": "jam_pelatihan",
+            "Importance": 0.0022
+          },
+          {
+            "Rank": 8,
+            "Fitur": "jurusan",
+            "Importance": 0.0019
+          },
+          {
+            "Rank": 9,
+            "Fitur": "jumlah_modul_selesai",
+            "Importance": 0.0013
+          },
+          {
+            "Rank": 10,
+            "Fitur": "jenis_kelamin",
+            "Importance": 0.0006
+          },
+          {
+            "Rank": 11,
+            "Fitur": "pengalaman_relevan",
+            "Importance": 0.0005
+          },
+          {
+            "Rank": 12,
+            "Fitur": "status_kuliah",
+            "Importance": 0.0
+          },
+          {
+            "Rank": 13,
+            "Fitur": "jeda_pindah_kerja_thn",
+            "Importance": 0.0
+          },
+          {
+            "Rank": 14,
+            "Fitur": "ukuran_perusahaan",
+            "Importance": 0.0
+          },
+          {
+            "Rank": 15,
+            "Fitur": "tipe_perusahaan",
+            "Importance": 0.0
+          }
+        ]
+      },
+      "Ensemble Bagging": {
+        "model_name": "Random Forest",
+        "top_features": [
+          {
+            "Rank": 1,
+            "Fitur": "indeks_pembangunan_kota",
+            "Importance": 0.1411
+          },
+          {
+            "Rank": 2,
+            "Fitur": "skor_kepuasan_kerja",
+            "Importance": 0.1338
+          },
+          {
+            "Rank": 3,
+            "Fitur": "persentase_kenaikan_gaji",
+            "Importance": 0.0797
+          },
+          {
+            "Rank": 4,
+            "Fitur": "ukuran_perusahaan",
+            "Importance": 0.0604
+          },
+          {
+            "Rank": 5,
+            "Fitur": "pengalaman_relevan",
+            "Importance": 0.0242
+          },
+          {
+            "Rank": 6,
+            "Fitur": "estimasi_gaji_bulanan_juta",
+            "Importance": 0.0121
+          },
+          {
+            "Rank": 7,
+            "Fitur": "status_kuliah",
+            "Importance": 0.0102
+          },
+          {
+            "Rank": 8,
+            "Fitur": "lama_pengalaman_thn",
+            "Importance": 0.0101
+          },
+          {
+            "Rank": 9,
+            "Fitur": "pendidikan",
+            "Importance": 0.0062
+          },
+          {
+            "Rank": 10,
+            "Fitur": "tipe_perusahaan",
+            "Importance": 0.0048
+          },
+          {
+            "Rank": 11,
+            "Fitur": "jam_pelatihan",
+            "Importance": 0.0032
+          },
+          {
+            "Rank": 12,
+            "Fitur": "jumlah_modul_selesai",
+            "Importance": 0.0032
+          },
+          {
+            "Rank": 13,
+            "Fitur": "jeda_pindah_kerja_thn",
+            "Importance": 0.0008
+          },
+          {
+            "Rank": 14,
+            "Fitur": "jenis_kelamin",
+            "Importance": 0.0
+          },
+          {
+            "Rank": 15,
+            "Fitur": "jurusan",
+            "Importance": 0.0
+          }
+        ]
+      },
+      "Ensemble Voting": {
+        "model_name": "Voting Classifier (LR+KNN+DT)",
+        "top_features": [
+          {
+            "Rank": 1,
+            "Fitur": "skor_kepuasan_kerja",
+            "Importance": 0.1867
+          },
+          {
+            "Rank": 2,
+            "Fitur": "indeks_pembangunan_kota",
+            "Importance": 0.1393
+          },
+          {
+            "Rank": 3,
+            "Fitur": "persentase_kenaikan_gaji",
+            "Importance": 0.1102
+          },
+          {
+            "Rank": 4,
+            "Fitur": "ukuran_perusahaan",
+            "Importance": 0.0695
+          },
+          {
+            "Rank": 5,
+            "Fitur": "estimasi_gaji_bulanan_juta",
+            "Importance": 0.059
+          },
+          {
+            "Rank": 6,
+            "Fitur": "lama_pengalaman_thn",
+            "Importance": 0.0582
+          },
+          {
+            "Rank": 7,
+            "Fitur": "jumlah_modul_selesai",
+            "Importance": 0.0574
+          },
+          {
+            "Rank": 8,
+            "Fitur": "jam_pelatihan",
+            "Importance": 0.0545
+          },
+          {
+            "Rank": 9,
+            "Fitur": "jeda_pindah_kerja_thn",
+            "Importance": 0.0494
+          },
+          {
+            "Rank": 10,
+            "Fitur": "pendidikan",
+            "Importance": 0.0378
+          },
+          {
+            "Rank": 11,
+            "Fitur": "status_kuliah",
+            "Importance": 0.0342
+          },
+          {
+            "Rank": 12,
+            "Fitur": "pengalaman_relevan",
+            "Importance": 0.0289
+          },
+          {
+            "Rank": 13,
+            "Fitur": "tipe_perusahaan",
+            "Importance": 0.0283
+          },
+          {
+            "Rank": 14,
+            "Fitur": "jurusan",
+            "Importance": 0.0131
+          },
+          {
+            "Rank": 15,
+            "Fitur": "jenis_kelamin",
+            "Importance": 0.0096
+          }
+        ]
+      }
+    }
+  },
+  "best_confusion_matrix": [
+    [
+      1655,
+      219
+    ],
+    [
+      158,
+      468
+    ]
+  ]
+}
