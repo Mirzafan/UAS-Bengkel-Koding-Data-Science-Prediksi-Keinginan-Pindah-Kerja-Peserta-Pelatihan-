@@ -163,7 +163,7 @@ def main():
     with st.sidebar:
         st.markdown(
             "**Nama :** Muhammad Mirza Fanani  \n"
-            "**NIM :** A11.2023.10573"
+            "**NIM :** A11.2023.15073"
         )
         st.markdown("---")
         st.title("🎓 Bengkel Koding DS")
