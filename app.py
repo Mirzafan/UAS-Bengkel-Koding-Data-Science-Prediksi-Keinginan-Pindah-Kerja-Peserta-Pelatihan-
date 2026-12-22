@@ -161,6 +161,11 @@ def main():
 
     # Sidebar
     with st.sidebar:
+        st.markdown(
+            "**Nama :** Muhammad Mirza Fanani  \n"
+            "**NIM :** A11.2023.10573"
+        )
+        st.markdown("---")
         st.title("🎓 Bengkel Koding DS")
         st.caption("Capstone Project UAS Ganjil 2026/2027")
         st.markdown("---")
